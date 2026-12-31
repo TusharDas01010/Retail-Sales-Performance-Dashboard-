@@ -166,6 +166,15 @@ My key learnings include:
 
 Special thanks to Codebasics for organizing the AI 30 Days Challenge and providing an opportunity to explore the practical applications of AI in data analytics.
 
+---
+
+## Project Presentation & Dashboard
+
+- **Presentation Video:** [Watch Project Presentation](https://youtu.be/E6z19Wk7R9A)
+- **Interactive Power BI Dashboard:** [View Dashboard](https://app.powerbi.com/view?r=eyJrIjoiZWRlNmMxMmYtNGY4Ny00OTdmLTgxYjktYTUwYmJjYzU5ODA2IiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9)
+
+Explore the project presentation to understand the analysis process, key business insights, and recommendations. You can also access the interactive dashboard to explore the sales performance data.
+
 
 
 
