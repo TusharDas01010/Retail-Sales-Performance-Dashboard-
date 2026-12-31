@@ -22,4 +22,6 @@ The dashboard helps understand sales performance, identify growth opportunities,
 
 ● Generate actionable business recommendations using data insights.
 
+---
 
+<img width="772" height="337" alt="Screenshot 2026-12-31 185116" src="https://github.com/user-attachments/assets/8db7e77b-2521-4db6-9a9b-362d1da0c6b5" />
