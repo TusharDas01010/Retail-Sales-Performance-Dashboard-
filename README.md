@@ -52,4 +52,44 @@ All important calculations and insights were reviewed and validated against the 
 
 ---
 
+# Key Business Insights
+
+𝟏. 𝐑𝐞𝐠𝐢𝐨𝐧𝐚𝐥 𝐏𝐞𝐫𝐟𝐨𝐫𝐦𝐚𝐧𝐜𝐞
+
+● East generated the highest sales of approximately 515.56K.
+
+● West followed with approximately 504.4K.
+
+● Central recorded the lowest sales of approximately 416.82K.
+
+● East and West are the strongest-performing regions.
+
+𝟐. 𝐌𝐨𝐧𝐭𝐡𝐥𝐲 𝐒𝐚𝐥𝐞𝐬 𝐏𝐞𝐫𝐟𝐨𝐫𝐦𝐚𝐧𝐜𝐞
+
+● August was the best-performing month with approximately 191K in sales.
+
+● October generated approximately 181K.
+
+● December recorded the lowest sales at approximately 111K.
+
+● Sales performance declined after October.
+
+𝟑. 𝐏𝐫𝐨𝐝𝐮𝐜𝐭 𝐏𝐞𝐫𝐟𝐨𝐫𝐦𝐚𝐧𝐜𝐞
+
+● Technology products are strong sales contributors.
+
+● Phones, Accessories, and Machines show strong performance.
+
+● Furniture has comparatively low profit margins of approximately 7% to 8%.
+
+𝟒. 𝐏𝐫𝐨𝐟𝐢𝐭𝐚𝐛𝐢𝐥𝐢𝐭𝐲 𝐀𝐧𝐚𝐥𝐲𝐬𝐢𝐬
+
+● Overall profit margin is approximately 10.14%.
+
+● Furniture profitability needs improvement.
+
+● Discount and pricing strategies should be reviewed to protect margins.
+
+---
+
 
