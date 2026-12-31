@@ -92,4 +92,24 @@ All important calculations and insights were reviewed and validated against the 
 
 ---
 
+# Business Recommendations
+
+Based on the analysis, the following actions are recommended:
+
+● 𝐄𝐚𝐬𝐭 𝐚𝐧𝐝 𝐖𝐞𝐬𝐭 𝐑𝐞𝐠𝐢𝐨𝐧𝐬: Maintain growth through customer retention and effective sales strategies.
+
+● 𝐂𝐞𝐧𝐭𝐫𝐚𝐥 𝐑𝐞𝐠𝐢𝐨𝐧: Investigate lower sales and improve regional marketing activities.
+
+● 𝐃𝐞𝐜𝐞𝐦𝐛𝐞𝐫 𝐒𝐚𝐥𝐞𝐬: Introduce seasonal promotions and targeted campaigns.
+
+● 𝐓𝐞𝐜𝐡𝐧𝐨𝐥𝐨𝐠𝐲 𝐏𝐫𝐨𝐝𝐮𝐜𝐭𝐬: Focus on high-performing products and maintain sufficient inventory.
+
+● 𝐅𝐮𝐫𝐧𝐢𝐭𝐮𝐫𝐞 𝐂𝐚𝐭𝐞𝐠𝐨𝐫𝐲: Review pricing, discounts, and product costs to improve profitability.
+
+● 𝐃𝐢𝐬𝐜𝐨𝐮𝐧𝐭 𝐒𝐭𝐫𝐚𝐭𝐞𝐠𝐲: Establish discount limits based on product profitability.
+
+---
+
+
+
 
