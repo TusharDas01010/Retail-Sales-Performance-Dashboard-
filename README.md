@@ -148,6 +148,23 @@ My key learnings include:
 
 ---
 
+# Project Information
+
+𝐂𝐡𝐚𝐥𝐥𝐞𝐧𝐠𝐞: Codebasics AI 30 Days 
+
+𝐏𝐫𝐨𝐣𝐞𝐜𝐭: Retail Sales Performance Dashboard
+
+𝐃𝐞𝐯𝐞𝐥𝐨𝐩𝐞𝐝 𝐛𝐲: Tushar Das
+
+𝐏𝐫𝐢𝐦𝐚𝐫𝐲 𝐓𝐨𝐨𝐥: Microsoft Power BI
+
+𝐏𝐫𝐨𝐣𝐞𝐜𝐭 𝐓𝐲𝐩𝐞: AI-Assisted Data Analytics
+
+---
+
+# Acknowledgement
+
+Special thanks to Codebasics for organizing the AI 30 Days Challenge and providing an opportunity to explore the practical applications of AI in data analytics.
 
 
 
