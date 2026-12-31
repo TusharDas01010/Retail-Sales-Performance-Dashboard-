@@ -45,3 +45,11 @@ AI played an important role throughout the project.
 ● 𝐑𝐞𝐜𝐨𝐦𝐦𝐞𝐧𝐝𝐚𝐭𝐢𝐨𝐧𝐬: Helped translate analytical findings into practical business actions.
 
 All important calculations and insights were reviewed and validated against the available dataset.
+
+---
+
+<img width="772" height="306" alt="image" src="https://github.com/user-attachments/assets/9e958e66-bf58-43ec-b2fd-b7f3fdff38ba" />
+
+---
+
+
