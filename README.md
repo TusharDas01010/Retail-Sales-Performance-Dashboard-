@@ -110,6 +110,45 @@ Based on the analysis, the following actions are recommended:
 
 ---
 
+# Dashboard Features
+
+● Interactive KPI cards.
+
+● Regional sales performance analysis.
+
+● Monthly sales trend analysis.
+
+● Product category analysis.
+
+● Profitability analysis.
+
+● Interactive filters and slicers.
+
+● Business-focused insights and recommendations.
+
+---
+
+# Project Learnings
+
+Through this project, I learned how AI can support the end-to-end data analytics workflow.
+
+My key learnings include:
+
+● Using AI to improve data preparation and analysis.
+
+● Developing interactive Power BI dashboards.
+
+● Understanding business KPIs and performance metrics.
+
+● Identifying business problems through data visualization.
+
+● Converting analytical findings into actionable recommendations.
+
+● Validating AI-assisted outputs instead of blindly relying on them.
+
+---
+
+
 
 
 
